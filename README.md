@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentLair is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://agentlair.dev/
+AgentLair provides persistent identity infrastructure for AI agents, offering email, vault, JWKS, x402 payments, and Agent Authentication Tokens (AAT). Built by Håkon Åmdal in Stavanger, Norway, the platform is open source, publicly documented, and includes a privacy policy and security model, enabling agents to have permanent addresses, credentials, audit trails, and namespaces that survive session restarts.
+
+**Areas:** Company · AI · Identity · Infrastructure · OpenSource
+
+## AgentLair on APIs.io
+
+Everything profiled for AgentLair is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentlair-dev/](https://apis.io/providers/agentlair-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [AgentLair Account API](https://apis.io/apis/agentlair-dev/agentlair-dev-account-api/) — Account management
+- [AgentLair Agent Profiles API](https://apis.io/apis/agentlair-dev/agentlair-dev-agent-profiles-api/) — Content-negotiated agent identity pages
+- [AgentLair Agents API](https://apis.io/apis/agentlair-dev/agentlair-dev-agents-api/) — The agents API from AgentLair, for agents.
+- [AgentLair Audit API](https://apis.io/apis/agentlair-dev/agentlair-dev-audit-api/) — The audit API from AgentLair, for audit.
+- [AgentLair Auth API](https://apis.io/apis/agentlair-dev/agentlair-dev-auth-api/) — API key creation, rotation, and magic link authentication
+- [AgentLair Billing API](https://apis.io/apis/agentlair-dev/agentlair-dev-billing-api/) — Usage and billing information
+- [AgentLair Budget API](https://apis.io/apis/agentlair-dev/agentlair-dev-budget-api/) — Per-agent spending caps, charge declaration, and approval flow
+- [AgentLair Calendar API](https://apis.io/apis/agentlair-dev/agentlair-dev-calendar-api/) — Agent-owned calendar — events and iCal feed
+- [AgentLair Credentials API](https://apis.io/apis/agentlair-dev/agentlair-dev-credentials-api/) — RFC 8628-inspired device flow for agents to request credentials from operators
+- [AgentLair E2e API](https://apis.io/apis/agentlair-dev/agentlair-dev-e2e-api/) — End-to-end encryption key management
+- [AgentLair Email API](https://apis.io/apis/agentlair-dev/agentlair-dev-email-api/) — Email inboxes — claim addresses, read inbox, send, webhooks
+- [AgentLair Findings API](https://apis.io/apis/agentlair-dev/agentlair-dev-findings-api/) — Security finding outcomes — program attestation and agent track-record aggregation
+- [AgentLair Health API](https://apis.io/apis/agentlair-dev/agentlair-dev-health-api/) — Service health
+- [AgentLair Inbox API](https://apis.io/apis/agentlair-dev/agentlair-dev-inbox-api/) — Alternative inbox API (v0.2 style)
+- [AgentLair Observations API](https://apis.io/apis/agentlair-dev/agentlair-dev-observations-api/) — Shared key-value observations for agent coordination
+- [AgentLair Pods API](https://apis.io/apis/agentlair-dev/agentlair-dev-pods-api/) — Multi-tenant pod management for platform builders
+- [AgentLair Stack API](https://apis.io/apis/agentlair-dev/agentlair-dev-stack-api/) — Domain stack provisioning
+- [AgentLair Trust API](https://apis.io/apis/agentlair-dev/agentlair-dev-trust-api/) — Behavioral trust scores for agents
+- [AgentLair Vault API](https://apis.io/apis/agentlair-dev/agentlair-dev-vault-api/) — Zero-knowledge encrypted secret storage (versioned)
+- [AgentLair Vault Legacy API](https://apis.io/apis/agentlair-dev/agentlair-dev-vault-legacy-api/) — Legacy encrypted seed storage (no auth required)
+- [AgentLair WebSocket API](https://apis.io/apis/agentlair-dev/agentlair-dev-websocket-api/) — Real-time inbox notifications over WebSocket
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AgentLair Agentic Access](https://apis.io/agentic-access/agentlair-dev/agentlair-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApiKey](https://apis.io/schemas/agentlair-dev/agentlair-dev-api-key/)
+- [CalEvent](https://apis.io/schemas/agentlair-dev/agentlair-dev-cal-event/)
+- [EmailMessage](https://apis.io/schemas/agentlair-dev/agentlair-dev-email-message/)
+- [Pod](https://apis.io/schemas/agentlair-dev/agentlair-dev-pod/)
+- [PodRateLimits](https://apis.io/schemas/agentlair-dev/agentlair-dev-pod-rate-limits/)
+- [SpendingCaps](https://apis.io/schemas/agentlair-dev/agentlair-dev-spending-caps/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agentlair Dev Context](https://apis.io/jsonld/agentlair-dev/agentlair-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AgentLair API Rules](https://apis.io/rules/agentlair-dev/agentlair-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AgentLair Authentication](https://apis.io/security/agentlair-dev/agentlair-dev-authentication/)
+- [AgentLair Domain Security](https://apis.io/security/agentlair-dev/agentlair-dev-domain-security/)
+- [AgentLair Vulnerability Disclosure](https://apis.io/security/agentlair-dev/agentlair-dev-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://agentlair.dev/)
+- [Getting started](https://agentlair.dev/getting-started)
+- [API reference](https://agentlair.dev/docs)
+- [Sign up](https://agentlair.dev/register)
+- [Security](https://agentlair.dev/security)
+- [Privacy policy](https://agentlair.dev/privacy)
+- [GitHub](https://github.com/hawkaa)
+
+## API Evangelist rating
+
+**Kin Score 48.6** — developing · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 69.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 19.1 |
+
+**Agent readiness 47.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 25.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentlair-dev/](https://apis.io/providers/agentlair-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentLair: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agentlair-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
